@@ -2,6 +2,8 @@
 
 保存先: https://github.com/DarumaPPAP/DevelopmentEvidence
 
+Google Driveにファイルを保管する場合は `references/drive-storage.md` の共通階層・重複防止・移動後の確認を必須とする。既存のデータを整理する場合も同じ規約を使う。GitHubを索引・Manifestの正本とし、Driveは実体の保管先に限定する。
+
 - 実測データ、評価条件、比較対象、出典、制約、採用判断を登録。過去の実験は retrospective と明記し、事前契約を捏造しない。
 - 保存先のAGENTS.md、README、Schema、CLIを確認。元ファイルが存在すればコピーを避け、安定した取得先とSHA-256を記録。期限・権限・未確認状態も記録。
 - 元データと新しい集計や解釈は分離。未実施・FAIL・HOLDも保存。
