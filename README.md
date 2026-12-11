@@ -7,3 +7,7 @@
 ```bash
 python tools/validate.py
 ```
+
+## 技術知識
+
+[knowledge/](knowledge/README.md) にプロジェクト横断の設計判断・適用条件・失敗条件を整理する。Skill本体・Skill評価・プロジェクト実測データとは区別する。
