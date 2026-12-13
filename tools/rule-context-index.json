@@ -1,0 +1,45 @@
+{
+  "sources": {
+    "UnityKB": {
+      "repository": "DarumaPPAP/UnityKB",
+      "scope": "Unity/C#の設計・実装・改修・Sample・Review",
+      "local_repo": "D:/Knowledge/UnityKB",
+      "remote": "https://github.com/DarumaPPAP/UnityKB.git",
+      "main_ref": "refs/heads/main",
+      "entry_points": ["AGENTS.md", "development/README.md"],
+      "session_index": "development/README.md",
+      "session_links": ["設計原則", "Architecture判断", "共通レビューChecklist"],
+      "experiment_revision": "0aae3689a319194145e6d76d20d9939500ef570b"
+    },
+    "UnrealEngine-KB": {
+      "repository": "DarumaPPAP/UnrealEngine-KB",
+      "scope": "UE内部構造・処理の調査と他Engineへの応用",
+      "entry_points": ["Research/index.md"]
+    },
+    "MyResourceCenter": {
+      "repository": "DarumaPPAP/MyResourceCenter",
+      "scope": "技術調査・解決策探索・OSS/Reference Assetの活用",
+      "entry_points": ["docs/local-reference-navigator.md", "generated/ai/resource-index.json", "docs/knowledge-brain.md"]
+    },
+    "GlobalSkills": {
+      "repository": "DarumaPPAP/GlobalSkills",
+      "scope": "共通作業手順・比較検証・Skill評価",
+      "entry_points": ["skills/development-verification/SKILL.md"]
+    },
+    "DevelopmentEvidence": {
+      "repository": "DarumaPPAP/DevelopmentEvidence",
+      "scope": "開発検証の既存証跡検索・再利用・登録",
+      "entry_points": ["docs/verification-cache.md"]
+    },
+    "DesignMemory": {
+      "repository": "DarumaPPAP/DesignMemory",
+      "scope": "UI/Webデザインの参照・制作・分析",
+      "entry_points": ["library/library_index.md", "tools/readme.md"]
+    },
+    "Beautiful-Definition": {
+      "repository": "DarumaPPAP/Beautiful-Definition",
+      "scope": "3D空間・画作り・Lighting・Material・Camera・演出",
+      "entry_points": ["Routing/AESTHETIC_ROUTER.md"]
+    }
+  }
+}
